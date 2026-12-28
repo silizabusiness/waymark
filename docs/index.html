@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Waymark — League of Legends Macro Scouting & Draft Intelligence</title>
+  <meta name="description" content="Studio-grade League of Legends macro scouting, Summoner's Rift spatial pressure, and macro-to-draft intelligence built on 1,738 real GRID pro games for Cloud9 Kia." />
+  <link rel="icon" type="image/png" href="favicon.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="topbar-inner">
+      <div class="brand">
+        <div class="logo-frame">
+          <img src="logo.png" alt="Waymark 3D Studio Logo" class="brand-logo" />
+        </div>
+        <div class="brand-text">
+          <div class="brand-row">
+            <span class="brand-name">WAYMARK</span>
+            <span class="brand-tag">GRID LoL · CAT 2</span>
+          </div>
+          <p class="brand-sub">Macro Scouting &amp; Draft Intelligence Workbench</p>
+        </div>
+      </div>
+
+      <div class="controls-bar">
+        <div class="control-group">
+          <label for="opponent-select" class="control-label">Cloud9 Kia vs Rival</label>
+          <select id="opponent-select" class="titanium-select" aria-label="Select opponent team"></select>
+        </div>
+        <div class="corpus-pill" id="corpus-pill">Loading GRID corpus…</div>
+      </div>
+    </div>
+
+    <nav class="nav-tabs" role="tablist" aria-label="Workbench views">
+      <button class="tab-btn active" role="tab" aria-selected="true" data-view="brief">
+        <span class="tab-index">01</span> Matchup Brief
+      </button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-view="tempo">
+        <span class="tab-index">02</span> Objective &amp; Tempo
+      </button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-view="rift">
+        <span class="tab-index">03</span> Rift Pressure Map
+      </button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-view="draft">
+        <span class="tab-index">04</span> Macro-to-Draft Bridge
+      </button>
+      <button class="tab-btn" role="tab" aria-selected="false" data-view="validation">
+        <span class="tab-index">05</span> Validation &amp; PyCharm
+      </button>
+    </nav>
+  </header>
+
+  <main class="workspace" id="workspace">
+    <!-- View 1: Matchup Brief -->
+    <section class="view-panel active" id="view-brief" role="tabpanel"></section>
+
+    <!-- View 2: Objective & Tempo -->
+    <section class="view-panel" id="view-tempo" role="tabpanel"></section>
+
+    <!-- View 3: Rift Pressure Map -->
+    <section class="view-panel" id="view-rift" role="tabpanel"></section>
+
+    <!-- View 4: Macro-to-Draft Bridge -->
+    <section class="view-panel" id="view-draft" role="tabpanel"></section>
+
+    <!-- View 5: Validation & PyCharm -->
+    <section class="view-panel" id="view-validation" role="tabpanel"></section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <span>WAYMARK v1.0.0 · Cloud9 × JetBrains Hackathon (Category 2 — League of Legends)</span>
+      <span class="footer-links">
+        <a href="profile/waymark-pitch-deck.pdf" target="_blank" rel="noopener">Pitch Deck PDF</a>
+        ·
+        <a href="jetbrains-inspection.json" target="_blank" rel="noopener">PyCharm 2025.3 JSON</a>
+        ·
+        <a href="https://github.com/silizabusiness/waymark" target="_blank" rel="noopener">GitHub (MIT)</a>
+      </span>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

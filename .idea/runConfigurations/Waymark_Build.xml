@@ -1,0 +1,8 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="Waymark Build Bundle" type="PythonConfigurationType" factoryName="Python">
+    <module name="waymark" />
+    <option name="SCRIPT_NAME" value="$PROJECT_DIR$/src/waymark/cli.py" />
+    <option name="PARAMETERS" value="build" />
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+  </configuration>
+</component>

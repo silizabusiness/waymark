@@ -1,0 +1,328 @@
+{
+  "tool": "JetBrains PyCharm 2025.3 (Build #PY-253.28294.336)",
+  "command": "pycharm/bin/inspect.sh waymark .idea/inspectionProfiles/Project_Default.xml <out> -d src -format json -v1",
+  "generated_at": "2026-12-28T16:46:33.563539+00:00",
+  "code_quality_summary": {
+    "PyShadowingNamesInspection": {
+      "before": 4,
+      "after": 0,
+      "delta": -4,
+      "action": "Renamed inner closure parameters in ingest.py (_elapsed_s) and lambda parameter in validation.py."
+    },
+    "DuplicatedCode": {
+      "before": 12,
+      "after": 5,
+      "delta": -7,
+      "action": "Extracted _record_draft_action() in ingest.py, _empty_conversion_buckets() in macro.py, and bucket factory in validation.py."
+    },
+    "ruff_lint_errors": {
+      "before": 3,
+      "after": 0,
+      "delta": -3,
+      "action": "Resolved E501 line-length and I001 import spacing across src/ and tests/."
+    },
+    "pytest_suite": {
+      "passed": 32,
+      "failed": 0,
+      "includes_zero_leakage_test": true
+    }
+  },
+  "raw_passes": {
+    "before_counts": {
+      "DuplicatedCode": 12,
+      "PyClassHasNoInitInspection": 3,
+      "PyInterpreterInspection": 9,
+      "PyShadowingNamesInspection": 4,
+      "PyTypeHintsInspection": 39,
+      "SpellCheckingInspection": 66
+    },
+    "after_counts": {
+      "DuplicatedCode": 5,
+      "PyClassHasNoInitInspection": 3,
+      "PyInterpreterInspection": 9,
+      "PyTypeHintsInspection": 39,
+      "SpellCheckingInspection": 69
+    },
+    "before_samples": {
+      "DuplicatedCode": [
+        {
+          "file": "src/waymark/ingest.py",
+          "line": 131,
+          "description": "Duplicate code: lines 131-137"
+        },
+        {
+          "file": "src/waymark/ingest.py",
+          "line": 140,
+          "description": "Duplicate code: lines 140-146"
+        },
+        {
+          "file": "src/waymark/macro.py",
+          "line": 107,
+          "description": "Duplicate code: lines 107-115"
+        },
+        {
+          "file": "src/waymark/macro.py",
+          "line": 214,
+          "description": "Duplicate code: lines 214-222"
+        },
+        {
+          "file": "src/waymark/macro.py",
+          "line": 241,
+          "description": "Duplicate code: lines 241-249"
+        }
+      ],
+      "PyClassHasNoInitInspection": [
+        {
+          "file": "src/waymark/models.py",
+          "line": 12,
+          "description": "Class has no __init__ method"
+        },
+        {
+          "file": "src/waymark/models.py",
+          "line": 22,
+          "description": "Class has no __init__ method"
+        },
+        {
+          "file": "src/waymark/models.py",
+          "line": 118,
+          "description": "Class has no __init__ method"
+        }
+      ],
+      "PyInterpreterInspection": [
+        {
+          "file": "src/waymark/macro.py",
+          "line": 1,
+          "description": "No Python interpreter configured for the project"
+        },
+        {
+          "file": "src/waymark/export.py",
+          "line": 1,
+          "description": "No Python interpreter configured for the project"
+        },
+        {
+          "file": "src/waymark/__init__.py",
+          "line": 1,
+          "description": "No Python interpreter configured for the project"
+        },
+        {
+          "file": "src/waymark/validation.py",
+          "line": 1,
+          "description": "No Python interpreter configured for the project"
+        },
+        {
+          "file": "src/waymark/cli.py",
+          "line": 1,
+          "description": "No Python interpreter configured for the project"
+        }
+      ],
+      "PyShadowingNamesInspection": [
+        {
+          "file": "src/waymark/validation.py",
+          "line": 38,
+          "description": "Shadows name 'g' from outer scope"
+        },
+        {
+          "file": "src/waymark/ingest.py",
+          "line": 96,
+          "description": "Shadows name 'occurred_at' from outer scope"
+        },
+        {
+          "file": "src/waymark/ingest.py",
+          "line": 96,
+          "description": "Shadows name 'ss_game' from outer scope"
+        },
+        {
+          "file": "src/waymark/ingest.py",
+          "line": 98,
+          "description": "Shadows name 'clk' from outer scope"
+        }
+      ],
+      "PyTypeHintsInspection": [
+        {
+          "file": "src/waymark/export.py",
+          "line": 20,
+          "description": "Type hint is invalid or refers to the expression which is not a correct type"
+        },
+        {
+          "file": "src/waymark/export.py",
+          "line": 21,
+          "description": "Type hint is invalid or refers to the expression which is not a correct type"
+        },
+        {
+          "file": "src/waymark/validation.py",
+          "line": 88,
+          "description": "Type hint is invalid or refers to the expression which is not a correct type"
+        },
+        {
+          "file": "src/waymark/validation.py",
+          "line": 89,
+          "description": "Type hint is invalid or refers to the expression which is not a correct type"
+        },
+        {
+          "file": "src/waymark/validation.py",
+          "line": 137,
+          "description": "Type hint is invalid or refers to the expression which is not a correct type"
+        }
+      ],
+      "SpellCheckingInspection": [
+        {
+          "file": "src/waymark/macro.py",
+          "line": 112,
+          "description": "Typo: In word 'voidgrubs'"
+        },
+        {
+          "file": "src/waymark/macro.py",
+          "line": 139,
+          "description": "Typo: In word 'voidgrubs'"
+        },
+        {
+          "file": "src/waymark/macro.py",
+          "line": 140,
+          "description": "Typo: In word 'voidgrubs'"
+        },
+        {
+          "file": "src/waymark/macro.py",
+          "line": 156,
+          "description": "Typo: In word 'voidgrub'"
+        },
+        {
+          "file": "src/waymark/macro.py",
+          "line": 164,
+          "description": "Typo: In word 'voidgrubs'"
+        }
+      ]
+    },
+    "after_samples": {
+      "DuplicatedCode": [
+        {
+          "file": "src/waymark/validation.py",
+          "line": 88,
+          "description": "Duplicate code: lines 88-90"
+        },
+        {
+          "file": "src/waymark/validation.py",
+          "line": 99,
+          "description": "Duplicate code: lines 99-101"
+        },
+        {
+          "file": "src/waymark/validation.py",
+          "line": 111,
+          "description": "Duplicate code: lines 111-115"
+        },
+        {
+          "file": "src/waymark/validation.py",
+          "line": 192,
+          "description": "Duplicate code: lines 192-200"
+        },
+        {
+          "file": "src/waymark/validation.py",
+          "line": 211,
+          "description": "Duplicate code: lines 211-219"
+        }
+      ],
+      "PyClassHasNoInitInspection": [
+        {
+          "file": "src/waymark/models.py",
+          "line": 11,
+          "description": "Class has no __init__ method"
+        },
+        {
+          "file": "src/waymark/models.py",
+          "line": 21,
+          "description": "Class has no __init__ method"
+        },
+        {
+          "file": "src/waymark/models.py",
+          "line": 117,
+          "description": "Class has no __init__ method"
+        }
+      ],
+      "PyInterpreterInspection": [
+        {
+          "file": "src/waymark/__init__.py",
+          "line": 1,
+          "description": "No Python interpreter configured for the project"
+        },
+        {
+          "file": "src/waymark/draft.py",
+          "line": 1,
+          "description": "No Python interpreter configured for the project"
+        },
+        {
+          "file": "src/waymark/ingest.py",
+          "line": 1,
+          "description": "No Python interpreter configured for the project"
+        },
+        {
+          "file": "src/waymark/stats.py",
+          "line": 1,
+          "description": "No Python interpreter configured for the project"
+        },
+        {
+          "file": "src/waymark/validation.py",
+          "line": 1,
+          "description": "No Python interpreter configured for the project"
+        }
+      ],
+      "PyTypeHintsInspection": [
+        {
+          "file": "src/waymark/ingest.py",
+          "line": 36,
+          "description": "Type hint is invalid or refers to the expression which is not a correct type"
+        },
+        {
+          "file": "src/waymark/ingest.py",
+          "line": 36,
+          "description": "Type hint is invalid or refers to the expression which is not a correct type"
+        },
+        {
+          "file": "src/waymark/ingest.py",
+          "line": 56,
+          "description": "Type hint is invalid or refers to the expression which is not a correct type"
+        },
+        {
+          "file": "src/waymark/ingest.py",
+          "line": 95,
+          "description": "Type hint is invalid or refers to the expression which is not a correct type"
+        },
+        {
+          "file": "src/waymark/ingest.py",
+          "line": 107,
+          "description": "Type hint is invalid or refers to the expression which is not a correct type"
+        }
+      ],
+      "SpellCheckingInspection": [
+        {
+          "file": "src/waymark/draft.py",
+          "line": 15,
+          "description": "Typo: In word 'voidgrubs'"
+        },
+        {
+          "file": "src/waymark/draft.py",
+          "line": 20,
+          "description": "Typo: In word 'Voidgrubs'"
+        },
+        {
+          "file": "src/waymark/draft.py",
+          "line": 26,
+          "description": "Typo: In word 'Teamfight'"
+        },
+        {
+          "file": "src/waymark/draft.py",
+          "line": 117,
+          "description": "Typo: In word 'Voidgrubs'"
+        },
+        {
+          "file": "src/waymark/draft.py",
+          "line": 135,
+          "description": "Typo: In word 'voidgrubs'"
+        }
+      ]
+    }
+  },
+  "headless_environment_notes": [
+    "PyInterpreterInspection (9) and PyTypeHintsInspection (39) reflect headless inspect.sh running without a local GUI SDK table; all types pass Python 3.13 runtime and ruff checks.",
+    "PyClassHasNoInitInspection (3) flags @dataclass(slots=True) models in models.py (synthetic __init__ generated at runtime).",
+    "SpellCheckingInspection (69) flags League of Legends domain terms (voidgrubs, atakhan, networth, riftscuttler)."
+  ]
+}
