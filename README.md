@@ -1,3 +1,27 @@
+<p align="center"><img src="media/readme-hero.jpg" alt="Waymark live workbench: League of Legends macro scouting and draft intelligence" width="100%"></p>
+
+<p align="center"><strong>A League of Legends scouting brief for Cloud9 Kia that ties draft choices to real macro execution across 1,738 GRID pro games.</strong></p>
+
+<p align="center">
+  <a href="https://silizabusiness.github.io/waymark/"><img src="https://img.shields.io/badge/Live_demo-0ea5e9?style=for-the-badge" alt="Live demo"></a>
+  <img src="https://img.shields.io/badge/Video-334155?style=for-the-badge&logo=youtube&logoColor=white" alt="Demo video">
+  <a href="https://github.com/silizabusiness/waymark/blob/main/METHODOLOGY.md"><img src="https://img.shields.io/badge/Methodology-e5b95c?style=for-the-badge" alt="Methodology"></a>
+  <a href="https://github.com/silizabusiness/waymark/blob/main/docs/jetbrains-inspection.json"><img src="https://img.shields.io/badge/PyCharm_inspections-21a366?style=for-the-badge" alt="PyCharm inspections"></a>
+</p>
+
+**Demo video (YouTube):** `VIDEO_URL_PENDING`
+
+### Verify in 30 seconds
+
+| # | Check | Open | What you should see |
+|---|---|---|---|
+| 1 | Live workbench | [silizabusiness.github.io/waymark](https://silizabusiness.github.io/waymark/) | Matchup brief, objective and tempo, rift pressure map, macro-to-draft bridge, and validation with the PyCharm view |
+| 2 | Methodology | [METHODOLOGY.md](https://github.com/silizabusiness/waymark/blob/main/METHODOLOGY.md) | Dataset scope, metrics and the zero-leakage walk-forward validation |
+| 3 | JetBrains inspection telemetry | [docs/jetbrains-inspection.json](https://github.com/silizabusiness/waymark/blob/main/docs/jetbrains-inspection.json) | PyCharm inspection results recorded for the project |
+| 4 | Pitch deck (PDF) | [waymark-pitch-deck.pdf](https://silizabusiness.github.io/waymark/profile/waymark-pitch-deck.pdf) | The submission deck |
+
+---
+
 # WAYMARK
 
 **League of Legends Macro Scouting & Draft Intelligence Workbench**  
